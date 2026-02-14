@@ -1,0 +1,110 @@
+
+
+@media(max-width: 460px)
+{
+
+    .container{
+        width: 90%;
+    }
+
+    .nav_menu{
+        display: none !important;
+    }
+    .humburger{
+        display: block !important;
+    }
+    .hire_me{
+        margin-top: 4px;
+    }
+    .hire_me>a{
+        padding: 8px 16px !important;
+        font-size: 14px;
+    }
+    .logo{
+        width: 80px !important;
+    }
+
+    .hero_wrapper{
+        flex-direction: column;
+    }
+
+    .hero_left {
+        width: 100%;
+    }
+    .left_top {
+        margin-bottom: 2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .user_info {
+        text-align: center;
+    }
+
+    .social_media {
+        display: flex;
+        justify-content: center;
+        margin-top: -20px;
+    }
+
+    .button_group{
+        justify-content: center;
+    }
+
+    .left_bottom>div {
+        padding: 25px 0px 25px 20px;
+    }
+    .usr_meta>div{
+        padding-right: 25px;
+    }
+    .hero_right {
+        width: 100%;
+    }
+    .hero_right>img {
+        width: 100%;
+    }
+    .section_description{text-align: center;}
+    .services_wrapper {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+    .about_wrapper {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 0px;
+    }
+    .about_right {
+        padding-top: 2rem;
+    }
+    .about_text{
+        gap: 10px;
+    }
+    .skill_wrapper {
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 20px;
+    }
+
+    a.filter_btn {
+        padding: 5px 15px;
+        font-size: 12px;
+    }
+    .filter_buttons {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .filter_items {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .input_field>textarea {
+        width: 100%;
+    }
+
+    .contact_form {
+        flex-direction: column;
+    }
+
+    .input_field>input{
+        width: 100%;
+    }
+
+}
